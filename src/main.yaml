@@ -63,6 +63,7 @@ $schema: Dialog
               - 练习场:
                   类型: desktop
                   文稿路径: 双栏练习场-解释器说话
+
                   标题: 安装Python解释器
                   参数: 
                       desktop:
