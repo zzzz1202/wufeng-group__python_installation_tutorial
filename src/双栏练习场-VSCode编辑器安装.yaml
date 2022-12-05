@@ -100,24 +100,3 @@ $schema: Dialog
       谁: 吴枫
       说:
       - 到这里，我们已经顺利安装完VS Code编辑器了。
-      - 为了方便你能在自己的计算机上复现，我已经为你准备好安装包了。
-      - 你的电脑型号是什么？
-  - 单选:
-      选项:
-      - Windows
-      - Mac
-  - 匹配:
-    - 模式: Windows
-      内容:
-      - 发言:
-          谁: 吴枫
-          说:
-          - 点击[这个链接](https://res.pandateacher.com/VSCodeUserSetup-x64-1.66.0.exe)你就可以下载Python解释器了。
-          - 你可以在安装时回看这个教程，祝你顺利。
-    - 模式: Mac
-      内容:
-        - 发言:
-            谁: 吴枫
-            说:
-            - 点击右边👉[这个链接](https://res.pandateacher.com/VSCode-darwin-universal.zip)你就可以下载Python解释器了。
-            - 你可以在安装时回看这个教程，祝你顺利。

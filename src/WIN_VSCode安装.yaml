@@ -100,7 +100,7 @@ $schema: Dialog
          这里我们要：
          *  1️⃣ 在桌面新建一个文件夹，任意命名
          *  2️⃣ 然后右键，选择用VS Code打开【或者拖拽到VS Code图标上】
-         *  3️⃣ 点击【新建】，命名为`1.py`
+         *  3️⃣ 点击【新建】，命名为**1.py**
          *  4️⃣ 把下面两行代码复制过去
          *  import pyttsx3
          *  pyttsx3.speak('6点55分')
@@ -110,14 +110,14 @@ $schema: Dialog
       谁: 吴枫
       说:
       - 是不是发现没法运行？
-      - 耐心等待一会儿，你会发现`右下角`会提示你安装Python拓展。
+      - 耐心等待一会儿，你会发现**右下角**会提示你安装Python拓展。
   - 图片:
       地址: https://static.pandateacher.com/iY5jXRECV9zMqMEUesICN.png
   - 发言:
       谁: 吴枫
       说:
       - 我们点击【安装】，然后继续等待，直到安装完成。
-      - 这里，能看到`右上角`有个播放按钮。点击，我们就可以运行代码了。
+      - 这里，能看到**右上角**有个播放按钮。点击，我们就可以运行代码了。
   - 图片:
       地址: https://static.pandateacher.com/f5e9AhlZ9XfQXNDhKQOf0.png
   - 发言:
