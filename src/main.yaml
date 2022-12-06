@@ -298,7 +298,7 @@ $schema: Dialog
             内容:
               - 旁白: 云桌面限时免费试用中
               - 云桌面开机:
-                    云桌面id : dt-lMXiTwLf
+                    云桌面id : dt-jYMgBbqX
               - 发言:
                   谁: 吴枫
                   说:
@@ -357,7 +357,7 @@ $schema: Dialog
                   标题: 安装Python解释器
                   参数: 
                       desktop:
-                        云桌面id : dt-lMXiTwLf 
+                        云桌面id : dt-jYMgBbqX
               - 发言:
                   谁: 吴枫
                   说:
@@ -376,7 +376,7 @@ $schema: Dialog
                   标题: 安装VSCode编辑器
                   参数: 
                       desktop:
-                        云桌面id : dt-lMXiTwLf 
+                        云桌面id : dt-jYMgBbqX
               - 发言:
                   谁: 吴枫
                   说:
@@ -415,7 +415,7 @@ $schema: Dialog
                       标题: 植物大战僵尸
                       参数: 
                         desktop:
-                          云桌面id: dt-lMXiTwLf 
+                          云桌面id: dt-jYMgBbqX
 
                 - 模式: 超级玛丽
                   内容:
@@ -429,7 +429,7 @@ $schema: Dialog
                       标题: 超级玛丽
                       参数: 
                         desktop:
-                          云桌面id: dt-lMXiTwLf 
+                          云桌面id: dt-jYMgBbqX 
 
                 - 模式: 愤怒的小鸟
                   内容:
@@ -443,7 +443,7 @@ $schema: Dialog
                       标题: 超级玛丽
                       参数: 
                         desktop:
-                          云桌面id: dt-lMXiTwLf 
+                          云桌面id: dt-jYMgBbqX
 
                 - 模式: 开心消消乐
                   内容:
@@ -457,7 +457,7 @@ $schema: Dialog
                       标题: 开心消消乐
                       参数: 
                         desktop:
-                          云桌面id: dt-lMXiTwLf 
+                          云桌面id: dt-jYMgBbqX 
                   - 发言:
                       谁: 吴枫
                       说:
