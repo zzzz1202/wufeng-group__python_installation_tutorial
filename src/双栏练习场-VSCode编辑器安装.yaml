@@ -1,7 +1,7 @@
 $schema: Dialog
 
 对话:
-  标题: Python运行环境安装
+  标题: VSCode编辑器安装
 
   大纲列表:
     - 标题: 一、安装VSCode编辑器
@@ -97,4 +97,4 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 到这里，我们已经顺利安装完VS Code编辑器了。
+      - 到这里，我们已经顺利安装完VSCode编辑器了。

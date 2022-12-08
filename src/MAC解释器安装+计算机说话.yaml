@@ -1,7 +1,7 @@
 $schema: Dialog
 
 对话:
-  标题: Python运行环境安装
+  标题: Python解释器安装
 
   大纲列表:
     - 标题: 一、安装Python解释器

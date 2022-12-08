@@ -1,7 +1,7 @@
 $schema: Dialog
 
 对话:
-  标题: 安装VSCode
+  标题: VSCode编辑器安装
 
   大纲列表:
     - 标题: 1.下载安装包
@@ -44,7 +44,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 点击【打开】，你就能进入VS Code编辑器了。
+      - 点击【打开】，你就能进入VSCode编辑器了。
   - 大纲:
       标题: 3.安装中文插件
       等级: 1
@@ -67,7 +67,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 到这里，我们已经顺利安装完VS Code编辑器了。
+      - 到这里，我们已经顺利安装完VSCode编辑器了。
   - 大纲:
       标题: 4.运行两行代码
       等级: 1
@@ -84,7 +84,7 @@ $schema: Dialog
        - |
          这里我们首先要通过VSCode打开一个文件夹。
          *  1️⃣ 在桌面新建一个文件夹，任意命名
-         *  2️⃣ 然后将文件夹拖拽到VS Code图标上
+         *  2️⃣ 然后将文件夹拖拽到VSCode图标上
   - 图片:
       地址: https://static.pandateacher.com/m5Kn_AJYvW3S_LgsMDCcC.png
   - 发言:
@@ -119,4 +119,4 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 那么，到这里，VS Code编辑器的安装就告一段落了。
+      - 那么，到这里，VSCode编辑器的安装就告一段落了。
