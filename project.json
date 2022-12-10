@@ -1,6 +1,6 @@
 {
-  "name": "python-installation-tutorial",
-  "description": "",
+  "name": "Python & VSCode安装指引",
+  "description": "Python&VSCode安装指引",
   "version": "0.0.1",
   "main": "main",
   "input": "src",
@@ -11,5 +11,6 @@
   "system": {
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
-  }
+  },
+  "cover": "https://static.cleword.cn/uploads/4f9c12e4/N8WavdfiIfwGca4UlYybI.webp.png"
 }

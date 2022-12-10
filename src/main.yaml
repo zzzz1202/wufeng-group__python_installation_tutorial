@@ -7,6 +7,7 @@ $schema: Dialog
     - 姓名: 吴枫
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
   内容:
+    - 旁白: 点击屏幕下方Enter键，分享内容就会继续。
     - 发言:
         谁: 吴枫
         说:
