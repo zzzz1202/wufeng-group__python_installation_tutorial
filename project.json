@@ -1,7 +1,7 @@
 {
   "name": "吴枫学长的安装秘籍",
   "description": "Python解释器&VSCode编辑器 安装教程",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
