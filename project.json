@@ -1,7 +1,7 @@
 {
   "name": "Python安装秘籍",
-  "description": "吴枫手把手 带你安装 Python 解释器 & VS Code 编辑器",
-  "version": "0.0.3",
+  "description": "吴枫手把手 带你安装 Python 解释器 & VS Code 编辑器，包会！",
+  "version": "0.0.4",
   "main": "main",
   "input": "src",
   "output": "out",
