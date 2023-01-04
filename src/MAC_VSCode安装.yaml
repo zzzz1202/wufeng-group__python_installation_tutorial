@@ -22,13 +22,15 @@ $schema: Dialog
       说:
       - 好的，让我们正式开始吧。请跟随下图的**实现步骤**逐一完成。
       - 一定要记得看清楚步骤的细节提示！！这个非常重要！！
+  
+
   - 大纲:
       标题: 1.下载安装包
       等级: 1   
   - 发言:
       谁: 吴枫
       说:
-      - 现在点击右边👉[这个链接](https://res.pandateacher.com/VSCode-darwin-universal.zip)你就可以下载安装包了。
+      - 现在点击右边👉<a href="https://res.pandateacher.com/VSCode-darwin-universal.zip"><font color=191970>这个链接</font></a>你就可以下载安装包了。
       - 这个安装包可能有点大，趁着电脑下载的时候，你可以休息一会儿。
 
   - 大纲:
