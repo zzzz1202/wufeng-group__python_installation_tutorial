@@ -35,7 +35,7 @@ $schema: Dialog
       说:
         
       - 但是，你看，这个界面是全英文的，你很难找到安装包在哪里。
-      - 所以我已经提前给你准备好安装包了，点击右边👉<a href="https://docs.forchange.cn/uploader/f/HgJvstSk4mhsmKDj.exe?attname=python-3.8.7-amd64.exe&download"><font color=191970>这个链接</font></a>，你就可以下载Python解释器了。
+      - 所以我已经提前给你准备好安装包了，点击右边👉<a href="https://docs.forchange.cn/uploader/f/HgJvstSk4mhsmKDj.exe?attname=python-3.8.7-amd64.exe&download"><font color=191970>这个链接</strong></font></a>，你就可以下载Python解释器了。
       - 趁着电脑下载的时候，你可以休息一会儿。
       - 安装包下载将会很快完成，请跟随**下面的步骤**进行安装。
       - 注意，一定要记得看清楚步骤的细节提示！！这个非常重要！！

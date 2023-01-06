@@ -12,7 +12,7 @@ $schema: Dialog
        说:
        - 欢迎来到《植物大战僵尸》的游戏世界。
     
-       - 这是给你的👉<a href="https://res.pandateacher.com/KRUJDXYS1672828076171.zip"><font color=191970>游戏包</font></a>，请点击下载。
+       - 这是给你的👉<a href="https://res.pandateacher.com/KRUJDXYS1672828076171.zip"><font color=191970>游戏包</strong></font></a>，请点击下载。
        - 接下来，我就来带着你一起来玩这款《植物大战僵尸》。
        - ➡️ 首先，请将刚才下载的压缩包进行**解压**。
        - ➡️ 然后，将**解压后的文件夹**拖拽到【VS Code】图标上。

@@ -30,7 +30,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 现在点击右边👉<a href="https://res.pandateacher.com/VSCode-darwin-universal.zip"><font color=191970>这个链接</font></a>你就可以下载安装包了。
+      - 现在点击右边👉<a href="https://res.pandateacher.com/VSCode-darwin-universal.zip"><font color=191970>这个链接</strong></font></a>你就可以下载安装包了。
       - 这个安装包可能有点大，趁着电脑下载的时候，你可以休息一会儿。
 
   - 大纲:
