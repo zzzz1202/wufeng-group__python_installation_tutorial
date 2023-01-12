@@ -31,7 +31,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-        - 你一定要等待它解压完成后，再使用 VS Code 打开文件夹。
+        - 你一定要等待它解压完成后，再使用 VSCode 打开文件夹。
   - 图片:
       地址: https://res.pandateacher.com/SKZDHFKP1673511167034.png
   - 发言:
