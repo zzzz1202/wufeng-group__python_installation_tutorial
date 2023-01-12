@@ -55,19 +55,18 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 这时候你会看到一个这样的窗口：
+      - 这时候你会看到一个这样的窗口，点击【确定】即可正常安装。
   - 图片: 
       地址: https://res.pandateacher.com/UADBX64B1673509352565.png
   - 发言:
       谁: 吴枫
       说:
-      - 点击【确定】即可正常安装。
+      - 此时会看到这个界面，我们直接勾选【同意此协议】。
   - 图片: 
       地址: https://static.pandateacher.com/99pp6k-l0DXUDTvibIrlf.png
   - 发言:
       谁: 吴枫
       说:
-      - 此时会看到这个界面，我们直接勾选【同意此协议】。
       - ➡️ 点击【下一步】，然后继续点击【下一步】，**直到**你看到类似下面的图片。
   - 图片: 
       地址: https://static.pandateacher.com/kKwzy9Mw2Lid359R4kUrB.png
