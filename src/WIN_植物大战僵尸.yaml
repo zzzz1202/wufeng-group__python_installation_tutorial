@@ -25,27 +25,37 @@ $schema: Dialog
       说:
       - 可以看到，这里提示我们【No module named 'pygame'】，意思是我们缺少了pygame这个模块。
       - 也就是说，这里我们需要像之前教计算机讲话时，安装pyttsx3模块一样，安装pygame。
-      - 那么，你还记得之前我们是怎么安装pyttsx3模块的吗？
-      - 我们当时只用了一行代码：【pip3 install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple】
+        - 那么，你还记得之前我们是怎么安装pyttsx3模块的吗？
+  - 发言:
+      谁: 吴枫
+      说:
+      - |
+       我们当时只用了一行代码：
+       ```python
+        pip install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
       - 猜猜看，如果我们想要安装pygame模块，要怎么写呢？
-      - 其实只需要把上面代码里的pyttsx3换成pygame就可以了：【pip3 install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple】
+      - |
+       其实只需要把上面代码里的pyttsx3换成pygame就可以了：
+       ```python
+        pip install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
       - 现在，来看我是怎么操作的：
 
   - 视频:
-      地址: https://res.pandateacher.com/7YPXBYOX1669886338565.mp4
+      地址: https://res.pandateacher.com/LCBVPFWG1669885984942.mp4
   - 发言:
       谁: 吴枫
       说:
       - 知道怎么操作的了吗？我们需要把上面这行代码复制到**下面框选的区域**，然后回车就可以了。
 
   - 图片:
-      地址: https://static.pandateacher.com/jUtW6vhIMipVUks_fnfUm.png
+      地址: https://res.pandateacher.com/P32NR6441673495711991.png
   - 发言:
       谁: 吴枫
       说:
       - 当pygame模块安装完成后，再次点击**右上角**的运行按钮。
       - 你就会发现游戏运行成功了。
-
   - 图片:
       地址: https://static.pandateacher.com/O7Zt3SO0T0ackW4Vdu7jW.png
   - 发言:
