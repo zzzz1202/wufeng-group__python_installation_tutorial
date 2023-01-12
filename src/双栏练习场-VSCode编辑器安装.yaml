@@ -55,7 +55,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-        - 这时候你会看到一个这样的窗口：
+      - 这时候你会看到一个这样的窗口：
   - 图片: 
       地址: https://res.pandateacher.com/UADBX64B1673509352565.png
   - 图片: 
