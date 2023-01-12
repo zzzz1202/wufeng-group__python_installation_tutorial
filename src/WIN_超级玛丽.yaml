@@ -23,9 +23,9 @@ $schema: Dialog
     - 发言:
         谁: 吴枫
         说:
-        - 可以看到，这里提示我们【No module named 'pygame'】，意思是我们缺少了pygame这个模块。
-        - 也就是说，这里我们需要像之前教计算机讲话时，安装pyttsx3模块一样，安装pygame。
-        - 那么，你还记得之前我们是怎么安装pyttsx3模块的吗？
+        - 可以看到，这里提示我们【No module named 'pygame'】，意思是我们缺少了 pygame 这个模块。
+        - 也就是说，这里我们需要像之前教计算机讲话时，安装 pyttsx3 模块一样，安装 pygame 。
+        - 那么，你还记得之前我们是怎么安装 pyttsx3 模块的吗？
     - 发言:
         谁: 吴枫
         说:
@@ -34,9 +34,9 @@ $schema: Dialog
          ```python
           pip install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
           ```
-        - 猜猜看，如果我们想要安装pygame模块，要怎么写呢？
+        - 猜猜看，如果我们想要安装 pygame 模块，要怎么写呢？
         - |
-         其实只需要把上面代码里的pyttsx3换成pygame就可以了：
+         其实只需要把上面代码里的 pyttsx3 换成 pygame 就可以了：
          ```python
           pip install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
           ```
@@ -54,7 +54,7 @@ $schema: Dialog
     - 发言:
         谁: 吴枫
         说:
-        - 当pygame模块安装完成后，再次点击**右上角**的运行按钮。
+        - 当 pygame 模块安装完成后，再次点击**右上角**的运行按钮。
         - 你就会发现游戏运行成功了。
 
     - 图片:
@@ -66,6 +66,6 @@ $schema: Dialog
         - |
           不过，需要注意的是：
           *  ➡️ 上下左右键用来移动
-          *  ➡️ A是跳跃，shift+A是大跳跃
+          *  ➡️ A 是跳跃， shift+A 是大跳跃
           *  ➡️ 空格键可发射火焰弹
         - 明白了游戏规则，那就开始玩耍吧。
