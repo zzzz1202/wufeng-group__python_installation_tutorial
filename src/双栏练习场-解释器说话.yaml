@@ -362,6 +362,7 @@ $schema: Dialog
 
   - 图片:
       地址: https://res.pandateacher.com/HT56NR1K1652776415648.gif
+      阴影: 隐藏
 
   - 发言:
       谁: 吴枫
