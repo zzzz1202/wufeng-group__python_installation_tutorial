@@ -250,15 +250,15 @@ $schema: Dialog
           说:
           - 这里，你遇到了一个小问题，不要怕，现在跟着我的步骤一步步来，就可以解决了。
           - 其实，出现这个问题是因为计算机找不到 pip 路径。
-          - 如何才能让计算机找到自己的pip路径呢？
+          - 如何才能让计算机找到自己的 pip 路径呢？
           - 首先，我们需要知道 pip 的路径在哪里。
-          - 1️⃣  我们找到电脑的菜单栏，在搜索框里输入python
+          - 1️⃣  我们找到电脑的菜单栏，在搜索框里输入【python】。
       - 图片:
           地址: https://static.pandateacher.com/JOTZuvjT4lQiJWchJCBVL.png
       - 发言:
           谁: 吴枫
           说:
-          - 2️⃣  这里，你可以看到几个与Python相关的文件，选择IDLE，右键【打开文件所在位置】
+          - 2️⃣  这里，你可以看到几个与 Python 相关的文件，选择IDLE，右键【打开文件所在位置】
           - 3️⃣  你可以看到有个 **Scripts** **文件夹**【ps.看不到的话找一下助教老师】
       - 图片:
           地址: https://static.pandateacher.com/lhRMqVgFU-49x-1B6HBy1.png
