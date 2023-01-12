@@ -12,7 +12,7 @@ $schema: Dialog
        谁: 吴枫
        说:
        - 欢迎来到《愤怒的小鸟》的游戏现场。
-       - 这是给你的👉<a href="https://res.pandateacher.com/3愤怒的小鸟.zip"><font color=191970>游戏包</font></a>，请点击下载。
+       - 这是给你的👉<a href="https://res.pandateacher.com/3愤怒的小鸟.zip"target="_blank"><strong><font color=0000FF>游戏包</strong></font></a>，请点击下载。
        - 接下来，我就来带着你一起来玩这款《植物大战僵尸》。
        - ➡️ 首先，请将刚才下载的压缩包，右键进行**解压**。【ps.解压方法一定要选择**解压到当前文件夹**，要不然后面可能会出错。】
        - ➡️ 然后，将解压后的文件夹拖进VSCode。
@@ -30,12 +30,16 @@ $schema: Dialog
       谁: 吴枫
       说:
       - |
-        我们当时只用了一行代码：
-        *  pip3 install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
+       我们当时只用了一行代码：
+       ```python
+        pip3 install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
       - 猜猜看，如果我们想要安装pygame模块，要怎么写呢？
       - |
-        其实只需要把上面代码里的pyttsx3换成pygame就可以了：
-        *  pip3 install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
+       其实只需要把上面代码里的pyttsx3换成pygame就可以了：
+       ```python
+        pip3 install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
       - 现在，来看我是怎么操作的：
   - 视频:
       地址: https://res.pandateacher.com/8TR3HSB51670235818237.mp4

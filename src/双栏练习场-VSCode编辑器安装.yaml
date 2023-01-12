@@ -23,7 +23,7 @@ $schema: Dialog
        说:
         - 这里就是云桌面的学习界面。
         - 你可以很方便的在左侧查看操作步骤，同时在右侧进行实操。
-        - 我们将在云端的Windows电脑完成VSCode编辑器的安装。
+        - 我们将在云端的 Windows 电脑完成 VSCode 编辑器的安装。
 
   - 发言:
       谁: 吴枫
@@ -42,11 +42,9 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 怎么样？下载好了吗？
-      - 接下来就到安装环节了。
       - 还是先看我演示一遍，然后你再自己操作。
   - 视频:
-      地址: https://res.pandateacher.com/QI9DR2IX1668748364344.mp4
+      地址: https://res.pandateacher.com/D9H59ZOO1673509097600.mp4
   - 发言:
       谁: 吴枫
       说:
@@ -57,7 +55,13 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-        - 这时候你会看到一个这样的窗口：
+      - 这时候你会看到一个这样的窗口，点击【确定】即可正常安装。
+  - 图片: 
+      地址: https://res.pandateacher.com/UADBX64B1673509352565.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 此时会看到这个界面，我们直接勾选【同意此协议】。
   - 图片: 
       地址: https://static.pandateacher.com/99pp6k-l0DXUDTvibIrlf.png
   - 发言:
@@ -118,9 +122,16 @@ $schema: Dialog
          *  1️⃣ 在桌面新建一个文件夹，任意命名
          *  2️⃣ 然后右键，选择用VSCode打开【或者拖拽到VS Code图标上】
          *  3️⃣ 点击【新建】，命名为**1.py**
-         *  4️⃣ 把下面两行代码复制过去
-         *  import pyttsx3
-         *  pyttsx3.speak('6点55分')
+  - 发言:
+      谁: 吴枫
+      说:
+       - |
+        然后将下面两行代码粘贴进去
+        ```python
+         import pyttsx3
+         pyttsx3.speak('6点55分')
+         ```
+       - 注意，一定要按组合键【Ctrl+S】对文件进行保存！！！
   - 图片:
       地址: https://static.pandateacher.com/Io7v7ALeCzxZHHJ2dp8BV.png
   - 发言:

@@ -36,7 +36,7 @@ $schema: Dialog
       说:
       - 但是，你看，这个界面是全英文的，你很难找到安装包在哪里。
 
-      - 所以我已经提前给你准备好安装包了，点击右边👉<a href="https://res.pandateacher.com/python-3.9.11-macos11.pkg"><font color=191970>这个链接</font></a>，你就可以下载Python解释器了。
+      - 所以我已经提前给你准备好安装包了，点击右边👉<a href="https://res.pandateacher.com/python-3.9.11-macos11.pkg"target="_blank"><strong><font color=0000FF>这个链接</strong></font></a>，你就可以下载Python解释器了。
       - 趁着电脑下载的时候，你可以休息一会儿。
       - 安装包下载将会很快完成，请跟随**下面的步骤**进行安装。
       - 注意，一定要记得看清楚步骤的细节提示！！这个非常重要！！
@@ -252,6 +252,12 @@ $schema: Dialog
       谁: 吴枫
       说:
       - 现在，我们的pyttsx3模块已经安装好了。
+  - 图片:
+      地址: https://res.pandateacher.com/HT56NR1K1652776415648.gif
+      阴影: 隐藏
+  - 发言:
+      谁: 吴枫
+      说:
       - 那我们就继续试一下这两行代码吧。
       - 和刚才是一样的。
       - 1️⃣ 我们依旧需要在光标处输入**python3**，然后回车
@@ -294,3 +300,4 @@ $schema: Dialog
             ```
       - 怎样？是不是听到了【你好，祝你今天愉快！】？
       - 如此，你也就成功完成了这个小挑战——让计算机开口说话。
+  - 撒花:

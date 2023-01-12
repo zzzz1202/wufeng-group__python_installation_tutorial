@@ -30,7 +30,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 现在点击右边👉<a href="https://res.pandateacher.com/VSCode-darwin-universal.zip"><font color=191970>这个链接</font></a>你就可以下载安装包了。
+      - 现在点击右边👉<a href="https://res.pandateacher.com/VSCode-darwin-universal.zip"target="_blank"><strong><font color=0000FF>这个链接</strong></font></a>你就可以下载安装包了。
       - 这个安装包可能有点大，趁着电脑下载的时候，你可以休息一会儿。
 
   - 大纲:
@@ -105,9 +105,11 @@ $schema: Dialog
       谁: 吴枫
       说:
       - |
-        安装完成后，把下面两行代码复制过去，点击**右上角**的播放按钮，就可以运行了。
-        *  import pyttsx3
-        *  pyttsx3.speak('6点55分')
+       安装完成后，把下面两行代码复制过去，点击**右上角**的播放按钮，就可以运行了。
+       ```python
+        import pyttsx3
+        pyttsx3.speak('6点55分')
+        ```
   - 图片:
       地址: https://static.pandateacher.com/Zl3tOEyWpTMJJDL9WZ5hg.png
   - 发言:
