@@ -38,7 +38,7 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 欢迎来到《植物大战僵尸》的游戏世界。
-        - ➡️ 接着，我们点击左侧的**main.py**文件，然后点击**右上角**的运行按钮。
+        - 我们点击左侧的**main.py**文件，然后点击**右上角**的运行按钮。
         - 是不是发现报错了？
   - 图片:
       地址: https://static.pandateacher.com/A2hYPq4_x7cvyVkHYbEvT.png
