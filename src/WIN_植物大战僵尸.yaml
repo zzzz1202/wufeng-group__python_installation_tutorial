@@ -25,7 +25,7 @@ $schema: Dialog
       说:
       - 可以看到，这里提示我们【No module named 'pygame'】，意思是我们缺少了pygame这个模块。
       - 也就是说，这里我们需要像之前教计算机讲话时，安装pyttsx3模块一样，安装pygame。
-        - 那么，你还记得之前我们是怎么安装pyttsx3模块的吗？
+      - 那么，你还记得之前我们是怎么安装pyttsx3模块的吗？
   - 发言:
       谁: 吴枫
       说:
