@@ -105,9 +105,11 @@ $schema: Dialog
       谁: 吴枫
       说:
       - |
-        安装完成后，把下面两行代码复制过去，点击**右上角**的播放按钮，就可以运行了。
-        *  import pyttsx3
-        *  pyttsx3.speak('6点55分')
+       安装完成后，把下面两行代码复制过去，点击**右上角**的播放按钮，就可以运行了。
+       ```python
+        import pyttsx3
+        pyttsx3.speak('6点55分')
+        ```
   - 图片:
       地址: https://static.pandateacher.com/Zl3tOEyWpTMJJDL9WZ5hg.png
   - 发言:
