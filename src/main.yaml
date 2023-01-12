@@ -427,7 +427,7 @@ $schema: Dialog
                         - 练习场:
                             类型: desktop
                             文稿路径: 双栏练习场-愤怒的小鸟
-                            标题: 超级玛丽
+                            标题: 愤怒的小鸟
                             参数: 
                               desktop:
                                 云桌面id: dt-jYMgBbqX
