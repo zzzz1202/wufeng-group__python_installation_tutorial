@@ -30,6 +30,12 @@ $schema: Dialog
   - 图片:
       地址: https://res.pandateacher.com/1WZ9Z2FP1670322145589.jpg
   - 发言:
+      谁: 吴枫
+      说:
+        - 你一定要等待它解压完成后，再使用VS Code打开文件夹。
+  - 图片:
+      地址: https://res.pandateacher.com/G2NDLU781673510167537.png
+  - 发言:
        谁: 吴枫
        说:
         - ➡️ 接着，我们点击左侧的**main.py**文件，然后点击**右上角**的运行按钮。
