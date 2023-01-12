@@ -42,11 +42,9 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 怎么样？下载好了吗？
-      - 接下来就到安装环节了。
       - 还是先看我演示一遍，然后你再自己操作。
   - 视频:
-      地址: https://res.pandateacher.com/QI9DR2IX1668748364344.mp4
+      地址: https://res.pandateacher.com/D9H59ZOO1673509097600.mp4
   - 发言:
       谁: 吴枫
       说:
