@@ -30,12 +30,16 @@ $schema: Dialog
       谁: 吴枫
       说:
       - |
-        我们当时只用了一行代码：
-        *  pip3 install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
+       我们当时只用了一行代码：
+       ```python
+        pip3 install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
       - 猜猜看，如果我们想要安装pygame模块，要怎么写呢？
       - |
-        其实只需要把上面代码里的pyttsx3换成pygame就可以了：
-        *  pip3 install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
+       其实只需要把上面代码里的pyttsx3换成pygame就可以了：
+       ```python
+        pip3 install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
+        ```
       - 现在，来看我是怎么操作的：
   - 视频:
       地址: https://res.pandateacher.com/8TR3HSB51670235818237.mp4
