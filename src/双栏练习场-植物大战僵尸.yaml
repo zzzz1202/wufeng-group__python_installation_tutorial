@@ -31,23 +31,23 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-        - 你一定要等待它解压完成后，再使用VS Code打开文件夹。
+        - 你一定要等待它解压完成后，再使用 VS Code 打开文件夹。
   - 图片:
       地址: https://res.pandateacher.com/G6U2VITN1673511167131.png
   - 发言:
        谁: 吴枫
        说:
         - 欢迎来到《植物大战僵尸》的游戏世界。
-        - 我们点击左侧的**main.py**文件，然后点击**右上角**的运行按钮。
+        - 我们点击左侧的 **main.py** 文件，然后点击**右上角**的运行按钮。
         - 是不是发现报错了？
   - 图片:
       地址: https://static.pandateacher.com/A2hYPq4_x7cvyVkHYbEvT.png
   - 发言:
       谁: 吴枫
       说:
-       - 可以看到，这里提示我们【No module named 'pygame'】，意思是我们缺少了pygame这个模块。
-       - 也就是说，这里我们需要像之前教计算机讲话时，安装pyttsx3模块一样，安装pygame。
-       - 那么，你还记得之前我们是怎么安装pyttsx3模块的吗？
+       - 可以看到，这里提示我们【No module named 'pygame'】，意思是我们缺少了 pygame 这个模块。
+       - 也就是说，这里我们需要像之前教计算机讲话时，安装 pyttsx3 模块一样，安装 pygame 。
+       - 那么，你还记得之前我们是怎么安装 pyttsx3 模块的吗？
   - 发言:
       谁: 吴枫
       说:
@@ -56,7 +56,7 @@ $schema: Dialog
         ```python
          pip install pyttsx3 -i https://pypi.tuna.tsinghua.edu.cn/simple
          ```
-       - 猜猜看，如果我们想要安装pygame模块，要怎么写呢？
+       - 猜猜看，如果我们想要安装 pygame 模块，要怎么写呢？
        - |
         其实只需要把上面代码里的pyttsx3换成pygame就可以了：
         ```python
