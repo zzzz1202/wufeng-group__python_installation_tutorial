@@ -62,7 +62,7 @@ $schema: Dialog
          ```
        - 猜猜看，如果我们想要安装 pygame 模块，要怎么写呢？
        - |
-        其实只需要把上面代码里的pyttsx3换成pygame就可以了：
+        其实只需要把上面代码里的 pyttsx3 换成 pygame 就可以了：
         ```python
          pip install pygame -i https://pypi.tuna.tsinghua.edu.cn/simple
          ```
