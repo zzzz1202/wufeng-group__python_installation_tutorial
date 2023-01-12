@@ -102,9 +102,16 @@ $schema: Dialog
          *  1️⃣ 在桌面新建一个文件夹，任意命名
          *  2️⃣ 然后右键，选择用VSCode打开【或者拖拽到VS Code图标上】
          *  3️⃣ 点击【新建】，命名为**1.py**
-         *  4️⃣ 把下面两行代码复制过去
-         *  import pyttsx3
-         *  pyttsx3.speak('6点55分')
+  - 发言:
+      谁: 吴枫
+      说:
+       - |
+        然后将下面两行代码粘贴进去
+        ```python
+         import pyttsx3
+         pyttsx3.speak('6点55分')
+         ```
+       - 注意，一定要按组合键【Ctrl+S】对文件进行保存！！！
   - 图片:
       地址: https://static.pandateacher.com/Io7v7ALeCzxZHHJ2dp8BV.png
   - 发言:
