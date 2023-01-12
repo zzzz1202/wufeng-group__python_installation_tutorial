@@ -114,8 +114,10 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 2️⃣ 接着，我们在终端光标闪烁的位置输入**python**，并点击回车键
+      - 2️⃣ 接着，我们像上图一样在光标的位置输入**python**，并点击回车键
       - 你看到下面出现>>>了吗？
+  - 图片: 
+      地址: https://static.pandateacher.com/B_2-RsBdb-2WAzBcuobGT.png
   - 单选:
       选项:
       - 没有
