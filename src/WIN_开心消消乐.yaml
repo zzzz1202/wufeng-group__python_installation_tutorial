@@ -10,13 +10,13 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-            - 欢迎来到《开心消消乐》的游戏现场。
-            
-            - 这是给你的👉<a href="https://res.pandateacher.com/ZJQ33ZNB1673513787099.zip"target="_blank"><strong><font color=0000FF>游戏包</strong></font></a>，请点击下载。
-            - ➡️ 首先，请将刚才下载的压缩包，右键进行**解压**。【ps.解压方法一定要选择**解压到当前文件夹**，要不然后面可能会出错。】
-            - ➡️ 然后，将解压后的文件夹，拖进 VSCode 。
-            - ➡️ 接着，我们点击左侧的 **main.py** 文件，然后点击**右上角**的运行按钮。
-            - 是不是发现报错了？
+      - 欢迎来到《开心消消乐》的游戏现场。
+      
+      - 这是给你的👉<a href="https://res.pandateacher.com/ZJQ33ZNB1673513787099.zip"target="_blank"><strong><font color=0000FF>游戏包</strong></font></a>，请点击下载。
+      - ➡️ 首先，请将刚才下载的压缩包，右键进行**解压**。【ps.解压方法一定要选择**解压到当前文件夹**，要不然后面可能会出错。】
+      - ➡️ 然后，将解压后的文件夹，拖进 VSCode 。
+      - ➡️ 接着，我们点击左侧的 **main.py** 文件，然后点击**右上角**的运行按钮。
+      - 是不是发现报错了？
   - 图片:
       地址: https://static.pandateacher.com/PNADqNSc7SIDBaKWRqBTh.png
   - 发言:
