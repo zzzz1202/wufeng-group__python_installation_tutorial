@@ -126,9 +126,11 @@ $schema: Dialog
       谁: 吴枫
       说:
        - |
-        现在将下面两行代码粘贴进去
-         *  import pyttsx3
-         *  pyttsx3.speak('6点55分')
+        然后将下面两行代码粘贴进去
+        ```python
+         import pyttsx3
+         pyttsx3.speak('6点55分')
+         ```
   - 图片:
       地址: https://static.pandateacher.com/Io7v7ALeCzxZHHJ2dp8BV.png
   - 发言:
