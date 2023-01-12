@@ -208,7 +208,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-       - ➡️ 我们需要**重新使用【win+R】命令，然后输入【cmd】后打开命令窗口**【划重点：一定要重新打开一个窗口！！！】
+       - ➡️ 我们需要**重新在搜索框输入【cmd】后打开命令窗口**。(划重点：一定要**<font color=da7332>重新打开一个窗口！</font>**)
   - 图片:
       地址: https://static.pandateacher.com/8VK8cYtcGchmbY3gYlVed.jpg
   - 发言:
