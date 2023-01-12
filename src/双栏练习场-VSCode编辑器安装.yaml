@@ -131,7 +131,7 @@ $schema: Dialog
          import pyttsx3
          pyttsx3.speak('6点55分')
          ```
-       - 注意，一定要按组合键【Ctrl+S】对文件进行保存。
+       - 注意，一定要按组合键【Ctrl+S】对文件进行保存！！！
   - 图片:
       地址: https://static.pandateacher.com/Io7v7ALeCzxZHHJ2dp8BV.png
   - 发言:
